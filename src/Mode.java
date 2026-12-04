@@ -1,1 +1,4 @@
-public enum Mode { SHORTEST, CHEAPEST }
+public enum Mode {
+    SHORTEST,
+    CHEAPEST
+}

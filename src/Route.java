@@ -2,9 +2,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Route {
-    public final List<String> path;
-    public final double totalDistance;
-    public final double totalCost;
+    public List<String> path;
+    public double totalDistance;
+    public double totalCost;
+
+    public Route() {
+        this.path = new ArrayList<>();
+    }
 
     public Route(List<String> path, double totalDistance, double totalCost) {
         this.path = path;
@@ -12,8 +16,9 @@ public class Route {
         this.totalCost = totalCost;
     }
 
+    /** An empty route: no path was found. */
     public static Route none() {
-        return new Route(new ArrayList<>(), 0, 0);
+        return new Route();
     }
 
     public boolean isEmpty() {
@@ -27,5 +32,3 @@ public class Route {
                 + String.format("  (distance %.1f km, cost %.1f)", totalDistance, totalCost);
     }
 }
-
-
