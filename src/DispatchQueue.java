@@ -29,4 +29,12 @@ public class DispatchQueue {
     public int size() {
         return heap.size();
     }
+
+     public java.util.List<Package> snapshot() {
+        java.util.List<Package> items = heap.toList();
+        items.sort(Comparator
+                .comparing(Package::getPriority)
+                .thenComparingLong(Package::getTimestamp));
+        return items;
+    }
 }

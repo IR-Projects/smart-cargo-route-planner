@@ -22,6 +22,10 @@ public class MinHeap<T> {
         return data.size();
     }
 
+      public java.util.List<T> toList() {
+        return new ArrayList<>(data);
+    }
+
     public T peek() {
         if (isEmpty()) {
             throw new NoSuchElementException("Heap is empty");
