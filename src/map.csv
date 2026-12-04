@@ -1,0 +1,33 @@
+# Istanbul map for the Smart Cargo Route Planner.
+# NOTE: distances (km) and costs are ROUGH PLACEHOLDERS. Replace them with real values (e.g. from Google Maps).
+# Columns: from,to,distance_km,cost,bidirectional   (bidirectional=false means one-way)
+from,to,distance,cost,bidirectional
+Mecidiyeköy,Şişli,2,5,true
+Mecidiyeköy,Kağıthane,4,12,true
+Şişli,Kağıthane,4,12,true
+Mecidiyeköy,Beşiktaş,4,12,true
+Şişli,Beşiktaş,5,14,true
+Şişli,Beyoğlu,4,12,true
+Beşiktaş,Beyoğlu,3,9,true
+Beyoğlu,Fatih,3,9,true
+Kağıthane,Beyoğlu,7,20,false
+Fatih,Zeytinburnu,6,18,true
+Fatih,Bakırköy,12,35,true
+Zeytinburnu,Bakırköy,5,15,true
+Zeytinburnu,Bağcılar,7,20,true
+Bağcılar,Bakırköy,8,24,true
+Bağcılar,Esenler,4,12,true
+Esenler,Fatih,8,24,true
+Esenler,Kağıthane,11,32,true
+Bağcılar,Başakşehir,12,35,true
+Başakşehir,Esenler,13,38,true
+Mecidiyeköy,Sarıyer,18,52,true
+Beşiktaş,Sarıyer,17,50,true
+Beşiktaş,Üsküdar,8,70,true
+Mecidiyeköy,Ataşehir,16,95,true
+Fatih,Üsküdar,9,20,true
+Üsküdar,Kadıköy,6,18,true
+Üsküdar,Ataşehir,11,32,true
+Kadıköy,Ataşehir,9,26,true
+Kadıköy,Maltepe,9,26,true
+Ataşehir,Maltepe,8,24,true
